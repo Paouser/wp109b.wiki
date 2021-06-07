@@ -39,3 +39,9 @@
     * 斜體 font-style: italic;
     * 例 :p.b{ font: italic (斜體) small-caps (開頭更大轉換小寫) bold (粗體) (字體大小)px/(行距)px; }
   * 文字大小font-size:
+6. 連結
+  * 未點擊 a:link { color:(顏色) }
+  * 點擊後 a:visited { color:(顏色) }
+  * 鼠標在連結上 a:hover { color:(顏色) }
+  * 鼠標按住 a:active { color:(顏色) }
+  
