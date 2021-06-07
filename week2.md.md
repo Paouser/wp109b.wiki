@@ -34,6 +34,7 @@
 6.表格
    * 基礎表格 <tr> <td> 1-1 </td> <td> 1-2 </td> </tr> <tr> <td> 2-1 </td> <td> 2-2 </td> </tr>
    * <tr> 行 </tr> ; <td> 列 </td>
+   * 列表 <ul> <li> 無順序 </li> </ul> ; <ol> <li> 有順序 </li> </ol>
    * <!DOCTYPE html>
 <html>
 <head>
@@ -99,4 +100,43 @@ tr:nth-child(even) {
 
 </body>
 </html>
-   
+7.選單
+  * 可輸入式選單<input type="text">
+  * 單選式按鈕式選單<input type="radio" id="名稱" name="選單名稱">
+    * 選單名稱不同可以複選
+  * 打勾式選單<input type ="checkbox" id="vehicle1>
+    * <label for="vehicle1"> (可輸入名稱) </label> <br>
+  * 送出結果 <input type="submit" value="送出">
+  * 下拉式選單<select id="cars" name="caes">
+    * <option value="第一個">名稱</option>
+    * <option value="第二個">名稱</option>
+    * <option value="預設" selected>名稱</option>
+  * 較大輸入區塊<textarea name="名稱" rows="長度" cols"寬度" </textarea>
+  * 可輸入式選取選單<input list="browsers" name="browser">
+                   * <datalist id="browsers"> </datalist>   </input type="submit">
+  * 預設按鈕
+    <input type="button">
+    <input type="checkbox">
+    <input type="color">
+    <input type="date">
+    <input type="datetime-local">
+    <input type="email">
+    <input type="file">
+    <input type="hidden">
+    <input type="image">
+    <input type="month">
+    <input type="number">
+    <input type="password">
+    <input type="radio">
+    <input type="range">
+    <input type="reset">
+    <input type="search">
+    <input type="submit">
+    <input type="tel">
+    <input type="text">
+    <input type="time">
+    <input type="url">
+    <input type="week">
+8.按鈕
+  * <button type="button" onclick="alert('按完按鈕出現字')">按鈕名稱</button>
+
