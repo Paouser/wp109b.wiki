@@ -37,5 +37,5 @@
   * 字體 font-style:
     * 無 font-style: normal;
     * 斜體 font-style: italic;
-    * 例 :p.b { font: italic (斜體) small-caps (開頭更大轉換小寫) bold (粗體) (字體大小)px/(行距)px; }
+    * 例 :p.b{ font: italic (斜體) small-caps (開頭更大轉換小寫) bold (粗體) (字體大小)px/(行距)px; }
   * 文字大小font-size:
