@@ -18,5 +18,5 @@
   * p.代號 { border-style: 格式 ;} <p class="代號">
   * 顏色 border-color: (顏色);
   * 指定邊線 border-( top ; right ; bottom ; left ;)-style: ( 格式 );
-
+  * p { border : (大小) px (格式) (顏色); }
   
