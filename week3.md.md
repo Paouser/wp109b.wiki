@@ -21,4 +21,4 @@
   * p { border : (大小) px (格式) (顏色); }
   * <img src="https://newbieengineerblog.files.wordpress.com/2016/12/css-box-model1.png?w=640">
     * /* 參考資料 : https://www.w3schools.com/css/css_boxmodel.asp 
-  
+  * 高度 height : (數字) px;
