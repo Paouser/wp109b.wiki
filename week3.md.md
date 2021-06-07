@@ -19,5 +19,5 @@
   * 顏色 border-color: (顏色);
   * 指定邊線 border-( top ; right ; bottom ; left ;)-style: ( 格式 );
   * p { border : (大小) px (格式) (顏色); }
-  * <img src="box-Model.jpg">
+  * <img src="file:///C:/Users/%E7%85%92%E8%BE%B0/Desktop/box-Model.jpg">
   
