@@ -101,7 +101,7 @@ tr:nth-child(even) {
 </body>
 </html>
 7.選單
-  * 可輸入式選單<input type="text">
+  * 可輸入式選單<input type="text"> </p>
   * 單選式按鈕式選單<input type="radio" id="名稱" name="選單名稱">
     * 選單名稱不同可以複選
   * 打勾式選單<input type ="checkbox" id="vehicle1>
