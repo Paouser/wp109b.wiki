@@ -19,5 +19,5 @@
   * 顏色 border-color: (顏色);
   * 指定邊線 border-( top ; right ; bottom ; left ;)-style: ( 格式 );
   * p { border : (大小) px (格式) (顏色); }
-  * <img src="https://newbieengineerblog.files.wordpress.com/2016/12/css-box-model1.png?w=640">
+  * <img src="css-box-model1.png?w=640">
   
