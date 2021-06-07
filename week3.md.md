@@ -6,7 +6,7 @@
   * 註解 /* 註解內容 */ HTML註解<!-- 註解內容 -->
 2.顏色寫法與HTML相同
   * 可以同時寫顏色與邊框<br><h1 style="border: 2px solid tomato;">Hello World</h1>
-  * 透明度 div.first { opacity: 透明度; } <br>
+  * 透明度 div.first { opacity: 透明度; } 
 3.背景
   * 可以用圖片 background-image
   * 可以重複   background-repeat
