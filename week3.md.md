@@ -7,10 +7,10 @@
 2. 顏色寫法與HTML相同
   * 可以同時寫顏色與邊框<h1 style="border: 2px solid tomato;">Hello World</h1>
   * 透明度 div.代號 { opacity: 透明度(數字); } 
-    * /* <div class="代號"> <h1> 內容 </h1> </div> */
-  * 自定義透明度 /* <div style="opacity:0.3;"> <h1> 文字 </h1> </div> */
+    * <div class="代號"> <h1> 內容 </h1> </div>
+  * 自定義透明度 <div style="opacity:0.3;"> <h1> 文字 </h1> </div>
 3. 背景
-  * 可以用圖片 background-image
+  * 可以用圖片 background-image : uel("圖檔");
   * 可以重複   background-repeat
   
 
