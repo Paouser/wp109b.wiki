@@ -31,4 +31,7 @@
     * 指定大寫 text-transform: uppercase;
     * 指定小寫 text-transform: lowercase;
     * 開頭大寫 text-transform: capitalize;
- * 空格 text-indent: (數字)px;
+  * 空格 text-indent: (數字)px;
+  * 文字間距 letter-spacing: (數字)px;
+  * 陰影 text-shadow: (座標X軸)px (座標Y軸)px  (模糊度)px (顏色);
+
