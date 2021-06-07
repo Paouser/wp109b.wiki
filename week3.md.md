@@ -31,3 +31,4 @@
     * 指定大寫 text-transform: uppercase;
     * 指定小寫 text-transform: lowercase;
     * 開頭大寫 text-transform: capitalize;
+ * 空格 text-indent: (數字)px;
