@@ -10,7 +10,7 @@
     * <div class="代號"> <h1> 內容 </h1> </div>
   * 自定義透明度 <div style="opacity:0.3;"> <h1> 文字 </h1> </div>
 3. 背景
-  * 可以用圖片 background-image : uel("圖檔");
+  * 可以用圖片 background-image : url("圖檔");
   * 可以重複   background-repeat
   
 
