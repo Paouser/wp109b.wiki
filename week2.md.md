@@ -1,6 +1,9 @@
 1. 圖檔
    * <img src="    .jpg" width=" " height=" ">
    * 若找不到圖檔可以用<img src="    .jpg" alt=" (文字敘述) ">
+   * 圖片加上超連結 <a href="網址"> <img src=" 圖片.gif" alt="HTML tutorial"> </a>
+     * 部分圖片連結<map name="workmap">
+                * <area shapr="rect" coords="X座標,Y座標,X2座標,Y2座標" alt="Computer" href="網址">  </map>
 2. 顏色
    * <style="color:#000000;> or <style="color:red;">
      * 顏色表示 #(十六進位) : rgb(十進位,  ,  ) : hsl(圓半徑,彩度%,亮度%) : rgba(十進位,  ,  ,透明度)
@@ -23,4 +26,13 @@
    * 註解 <!--      -->
 4.全部套用
    * <head>   <style>  body {......}; h1 {......}; p {......}; </style>  </head>
+5.連結
+   * 新視窗<a href="網址" target="_blank"> (新視窗) !</a>
+   * 原本視窗<a href="網址"</a>
+   * 根目錄 <a href="/css/default.asp">CSS Tutorial </a>
+   * 相對路徑<a href="../css/default.asp">CSS Tutorial </a>
+6.表格
+   * 基礎表格 <tr> <td> 1-1 </td> <td> 1-2 </td> </tr> <tr> <td> 2-1 </td> <td> 2-2 </td> </tr>
+   * <tr> 行 </tr> ; <td> 列 </td>
 
+   
