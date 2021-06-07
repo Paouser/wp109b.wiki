@@ -22,3 +22,8 @@
   * <img src="https://newbieengineerblog.files.wordpress.com/2016/12/css-box-model1.png?w=640">
     * /* 參考資料 : https://www.w3schools.com/css/css_boxmodel.asp 
   * 高度 height : (數字) px;
+5. 線條
+  * 文字上方 text-decoration: overline;
+  * 文字中   text-decoration: line-through;
+  * 文字下   text-decoration: underline;
+
