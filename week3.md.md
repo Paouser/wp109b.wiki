@@ -9,7 +9,7 @@
   * 透明度 div.代號 { opacity: 透明度(數字); } 
     * <div class="代號"> <h1> 內容 </h1> </div> 
   * 自定義透明度 <div style="opacity:0.3;"> <h1> 文字 </h1> </div>
-  * #代號 .blacking { 格式 } <div id="代號"> <div> <p class="blacking">文字</p> </div>
+  * #代號 .blacking { 格式 } <div id="代號"> <div> <p class="blacking">文字</p> </div><br>
 3. 背景
   * 可以用圖片 background-image : url("圖檔");
   * 可以重複(指定座標 X軸或Y軸)   background-repeat: repeat-x;
