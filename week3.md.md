@@ -33,5 +33,8 @@
     * 開頭大寫 text-transform: capitalize;
   * 空格 text-indent: (數字)px;
   * 文字間距 letter-spacing: (數字)px;
-  * 陰影 text-shadow: (座標X軸)px (座標Y軸)px  (模糊度)px (顏色);
-
+  * 陰影 text-shadow: (座標X軸)px (座標Y軸)px (模糊度)px (顏色);
+  * 字體 font-style:
+    * 無 font-style: normal;
+    * 斜體 font-style: ltalic;
+  * 文字大小font-size:
