@@ -8,3 +8,4 @@
    * 文字大小  <h1 style="font-size: (數字)px;">
    * 換行  <p> 第一行 </p>     <p> 第二行 </p> ///// <p> 第一行 <br> 第二行 </br> </p> ///// 不要格式化<pre>   </pre>
    * 水平線 <hr/>
+   * 文字對齊 <style="text-align:center;">靠中間對齊
