@@ -20,5 +20,5 @@
   * 指定邊線 border-( top ; right ; bottom ; left ;)-style: ( 格式 );
   * p { border : (大小) px (格式) (顏色); }
   * <img src="https://newbieengineerblog.files.wordpress.com/2016/12/css-box-model1.png?w=640">
-    * /* 圖片來自https://newbieengineerblog.wordpress.com/2016/12/22/css-%E5%8D%80%E5%A1%8A%E6%A8%A1%E5%9E%8B-box-model/ 
+    * /* 參考資料 : https://www.w3schools.com/css/css_boxmodel.asp 
   
