@@ -39,13 +39,6 @@
     * 斜體 font-style: italic;
     * 例 :p.b{ font: italic (斜體) small-caps (開頭更大轉換小寫) bold (粗體) (字體大小)px/(行距)px; }
   * 文字大小font-size:
-  * 固定文字位置 div.fixed { position: sixed;(top:(數字);bottom :(數字);right :(數字);left:(數字);border : (規格); }
-    * 相對於整個畫面 fixed
-    * 畫面移動文字不移動 position : sticky;
-    * 超過外框不截文字 overflow: visible;
-    * 超出外框截字 overflow: hidden;
-    * 限制在外框內 overflow: scroll;
-    * 超出才顯示捲軸 overflow: auto;
 6. 連結
   * 未點擊 a:link { color:(顏色) }
   * 點擊後 a:visited { color:(顏色) }
