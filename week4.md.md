@@ -15,3 +15,4 @@
   * 可指定X軸或Y軸 overflow-x:  overflow-y: <br>
 3.圖片 img { 格式 }
   * 浮動在 float:(右right,左left,上top,下bottom;)
+  * 不浮動 float:none;
