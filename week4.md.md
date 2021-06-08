@@ -37,6 +37,9 @@
   * 首次點擊 p:first-child { (變化) }
   * 雙重標記 p:first-child 代碼 ;
 
-5. 按鈕 button { padding(大小); 
+5. 按鈕 button { padding(大小)px; background-color(背景顏色); color(文字顏色); border: (邊界)px; border-radius: (角)px; }
  
- 6.
+6.功能性 
+  * 計時器 transition: [width(寬) (秒數)s ; height(高) (秒數)s ; ]
+    * 計時器延遲 transition-delay: (秒數)s;
+
