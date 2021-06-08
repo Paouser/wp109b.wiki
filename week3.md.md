@@ -54,6 +54,6 @@
   * 方形 ui.b { list-style-type : square; }
   * 羅馬數字 ol.c { list-style-type : upper-roman; } (連續性 用ol)
   * 小寫英文 ol.d {list-style-type : lower-alpha; } (連續性 用ol)
-1. 代碼標記 div p { 格式 }
+8. 代碼標記 div p { 格式 }
   *在<div>到</div>中間找尋<p></p>
   * 例:div p { 格式 } <div> <p> (格式) </p> <h1> (非格式) </h1> </div>
