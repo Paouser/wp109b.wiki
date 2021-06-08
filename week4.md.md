@@ -12,6 +12,6 @@
   * 超出外框截字 overflow: hidden;
   * 限制在外框內 overflow: scroll;
   * 超出才顯示捲軸 overflow: auto;
-  * 可指定X軸或Y軸 overflow-x:  overflow-y:
+  * 可指定X軸或Y軸 overflow-x:  overflow-y: <br>
 3.圖片 img { 格式 }
   * 浮動在 float:(右right,左left,上top,下bottom;)
