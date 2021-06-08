@@ -44,4 +44,9 @@
   * 點擊後 a:visited { color:(顏色) }
   * 鼠標在連結上 a:hover { color:(顏色) }
   * 鼠標按住 a:active { color:(顏色) }
-  
+  * 也可以設定背景顏色background-color:
+7. 標記  list-style-type:
+  * 空心圓 ul.a { list-style-type : circle; }
+  * 方形 ui.b { list-style-type : square; }
+  * 羅馬數字 ol.c { list-style-type : upper-roman; } (連續性 用ol)
+  * 小寫英文 ol.d {list-style-type : lower-alpha; } (連續性 用ol)
