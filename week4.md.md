@@ -22,10 +22,17 @@
     * 直接換行 display:block;
     * 隱藏 display:none;
       * 顯示隱藏 div:hover p { display:black;}
+  * 指定第一個字 p::first-letter { (格式) }
+  * 指定代號 p.代號::first-letter{ (格式) }
+  * 指定行數 p::first-line
+  * 文字之前 h1::befor
 
 3. 圖片 img { 格式 }
   * 浮動在 float:(右right,左left,上top,下bottom;)
   * 不浮動 float:none;
+  * 透明混合鼠標 img {opacity: (透明度)}
+    * img hover{ opacity: (透明度) }
+  
 4. 鼠標
   * 首次點擊 p:first-child { (變化) }
   * 雙重標記 p:first-child 代碼 ;
