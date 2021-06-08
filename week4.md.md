@@ -1,4 +1,4 @@
-1.節點
+1. 節點
   * 節點以內全包含 div p{ 格式; }
   * 節點以內第一項要符合 div>p{ 格式; } 
     * 例:<div> <p> 格式 </p>   <h1> <p> 非格式 </p> </h1>
@@ -7,8 +7,7 @@
   * 重複節點 div{ 格式 } .div{ 格式 }
   * 清除空間 .div{ clear: (方向) }
   
-
-2.固定文字位置 div.fixed { position: sixed;(top:(數字);bottom :(數字);right :(數字);left:(數字);border : (規格); } 
+2. 固定文字位置 div.fixed { position: sixed;(top:(數字);bottom :(數字);right :(數字);left:(數字);border : (規格); } 
   * 相對於整個畫面 fixed
   * 畫面移動文字不移動 position : sticky;
   * 超過外框不截文字 overflow: visible;
@@ -21,6 +20,11 @@
     * 符合文字 display:inline;
     * 符合外框大小 display:inline-block;
     * 直接換行 display:block;
-3.圖片 img { 格式 }
+    * 隱藏 display:none;
+      * 顯示隱藏 div:hover p { display:black;}
+
+3. 圖片 img { 格式 }
   * 浮動在 float:(右right,左left,上top,下bottom;)
   * 不浮動 float:none;
+4. 鼠標
+  * 首次點擊 p:first-child { (變化) }
