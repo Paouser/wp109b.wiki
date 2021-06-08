@@ -45,6 +45,7 @@
     * 超過外框不截文字 overflow: visible;
     * 超出外框截字 overflow: hidden;
     * 限制在外框內 overflow: scroll;
+    * 超出才顯示捲軸 overflow: auto;
 6. 連結
   * 未點擊 a:link { color:(顏色) }
   * 點擊後 a:visited { color:(顏色) }
