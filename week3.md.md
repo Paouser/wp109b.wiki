@@ -40,6 +40,9 @@
     * 例 :p.b{ font: italic (斜體) small-caps (開頭更大轉換小寫) bold (粗體) (字體大小)px/(行距)px; }
   * 文字大小font-size:
   * 固定文字位置 div.fixed { position: sixed;(top:(數字);bottom :(數字);right :(數字);left:(數字);border : (規格); }
+    * 相對於整個畫面 fixed
+    * 畫面移動文字不移動 position : sticky;
+    * 超過外框不截文字 overflow: visible;
 6. 連結
   * 未點擊 a:link { color:(顏色) }
   * 點擊後 a:visited { color:(顏色) }
@@ -51,3 +54,6 @@
   * 方形 ui.b { list-style-type : square; }
   * 羅馬數字 ol.c { list-style-type : upper-roman; } (連續性 用ol)
   * 小寫英文 ol.d {list-style-type : lower-alpha; } (連續性 用ol)
+8.代碼標記 div p { 格式 }
+  *在<div>到</div>中間找尋<p></p>
+  * 例:div p { 格式 } <div> <p> (格式) </p> <h1> (非格式) </h1> </div>
