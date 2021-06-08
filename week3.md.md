@@ -39,6 +39,7 @@
     * 斜體 font-style: italic;
     * 例 :p.b{ font: italic (斜體) small-caps (開頭更大轉換小寫) bold (粗體) (字體大小)px/(行距)px; }
   * 文字大小font-size:
+  * 固定文字位置 div.fixed { position: sixed;(top:(數字);bottom :(數字);right :(數字);left:(數字);border : (規格); }
 6. 連結
   * 未點擊 a:link { color:(顏色) }
   * 點擊後 a:visited { color:(顏色) }
