@@ -7,7 +7,7 @@
   * 重複節點 div{ 格式 } .div{ 格式 }
   * 清除空間 .div{ clear: (方向) }
   
-2. 固定文字位置 div.fixed { position: sixed;(top:(數字);bottom :(數字);right :(數字);left:(數字);border : (規格); } 
+2.固定文字位置 div.fixed { position: sixed;(top:(數字);bottom :(數字);right :(數字);left:(數字);border : (規格); } 
   * 相對於整個畫面 fixed
   * 畫面移動文字不移動 position : sticky;
   * 超過外框不截文字 overflow: visible;
@@ -23,8 +23,8 @@
     * 隱藏 display:none;
       * 顯示隱藏 div:hover p { display:black;}
 
-3. 圖片 img { 格式 }
+3.圖片 img { 格式 }
   * 浮動在 float:(右right,左left,上top,下bottom;)
   * 不浮動 float:none;
-4. 鼠標
+4.鼠標
   * 首次點擊 p:first-child { (變化) }
