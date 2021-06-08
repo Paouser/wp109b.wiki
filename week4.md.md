@@ -37,4 +37,6 @@
   * 首次點擊 p:first-child { (變化) }
   * 雙重標記 p:first-child 代碼 ;
 
-5.
+5. 按鈕 button { padding(大小); 
+ 
+ 6.
