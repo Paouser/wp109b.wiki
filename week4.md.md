@@ -3,7 +3,7 @@
   * 節點以內第一項要符合 div>p{ 格式; } 
     * 例:<div> <p> 格式 </p>   <h1> <p> 非格式 </p> </h1>
   * 節點後第一項 div+p{ 格式 }
-  * 節點後所有項 div~p{ 格式 }
+  * 節點後所有項 div~p{ 格式 }<br>
 2.固定文字位置 div.fixed { position: sixed;(top:(數字);bottom :(數字);right :(數字);left:(數字);border : (規格); } 
   * 相對於整個畫面 fixed
   * 畫面移動文字不移動 position : sticky;
