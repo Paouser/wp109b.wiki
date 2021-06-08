@@ -43,6 +43,8 @@
     * 相對於整個畫面 fixed
     * 畫面移動文字不移動 position : sticky;
     * 超過外框不截文字 overflow: visible;
+    * 超出外框截字 overflow: hidden;
+    * 限制在外框內 overflow: scroll;
 6. 連結
   * 未點擊 a:link { color:(顏色) }
   * 點擊後 a:visited { color:(顏色) }
