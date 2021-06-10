@@ -1,6 +1,6 @@
 1. <h1>JAVASCRIPT</h1>
   *<p>點擊改變文字 document.getElementById("代號").innerHTML(文字)</p.>
-     <p id="代號">內容</p>
+    * <p id="代號">內容</p>
     * <p><button type="button"</p>
     * onclick='document.getElementById("代號").innerHTML = "(改變內容)" '>(按鈕名稱)</button>
     * 改變文字大小 document.getElementById('代碼').style.fontSize='35px'
