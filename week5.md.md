@@ -1,0 +1,10 @@
+1. JAVASCRIPT
+  *點擊改變文字
+    * <p id="代號">內容</p>
+    * <button type="button"
+    * onclick='document.getElementById("代號").innerHTML = "(改變內容)" '>(按鈕名稱)</button>
+  * 點擊改變圖片
+    * <img id="圖片代號" src="圖片網址.gif" style="width:(圖片大小)px">
+    * <button
+    * onclick="document.getElementById('圖片代號').src='改變的圖片網址.gif' ">(按鈕名稱)</button>
+
