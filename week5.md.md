@@ -1,5 +1,5 @@
 1. <h1>JAVASCRIPT</h1>
-  *點擊改變文字 document.getElementById("代號").innerHTML(文字)
+*點擊改變文字 document.getElementById("代號").innerHTML(文字)
     * <p id="代號">內容</p>
     * <button type="button"
     * onclick='document.getElementById("代號").innerHTML = "(改變內容)" '>(按鈕名稱)</button>
