@@ -7,4 +7,4 @@
     * <img id="圖片代號" src="圖片網址.gif" style="width:(圖片大小)px">
     * <button
     * onclick="document.getElementById('圖片代號').src='改變的圖片網址.gif' ">(按鈕名稱)</button>
-  * 超連結 document.getElementById("代號").innerHTML ="<a href="http://tw.youtube.com">Youtube</a>
+  * 超連結 document.getElementById("代號").innerHTML ="<a href="http://USA.youtube.com">Youtube</a>
