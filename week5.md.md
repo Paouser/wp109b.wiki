@@ -1,4 +1,4 @@
-1. JAVASCRIPT<br>
+1. <h1>JAVASCRIPT</h1>
   *點擊改變文字
     * <p id="代號">內容</p>
     * <button type="button"
