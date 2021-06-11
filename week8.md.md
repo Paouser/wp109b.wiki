@@ -9,3 +9,13 @@
   * 迴圈 for ( var i=1 ; i<=10 ;i++) { (執行檔); }
     * console.log("i=",i);
     * 輸出 i=1.i=2.......
+    * 跳出迴圈 break;
+  * 陣列 var a=[1,2,3,4,5,6];
+    * 取出陣列for(var o of a) {
+      * (var o of a)
+    * 多一個空格console.log("o=",o); }
+    * 取消空格console.log("o=%s",o); }
+    * 取出索引值 for(var i in a) {
+    * console.log("a[%s]=%d",i,a[i]); }
+
+
