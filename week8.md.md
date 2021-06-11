@@ -12,10 +12,11 @@
     * 跳出迴圈 break;
   * 陣列 var a=[1,2,3,4,5,6];
     * 取出陣列for(var o of a) {
-      * (var o of a)
+      * (var o of a)是指o的值等於a的值
     * 多一個空格console.log("o=",o); }
     * 取消空格console.log("o=%s",o); }
     * 取出索引值 for(var i in a) {
+      * (var i in a)是指a對i來說是第幾個數
     * console.log("a[%s]=%d",i,a[i]); }
 
 
