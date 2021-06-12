@@ -32,4 +32,8 @@
     * 取出特定字元 x="0123456789"
       * 第三個開始拿兩個x.substr(3,2)//等於'34'
       * 第三個到第七個x.substring(3,7)//等於'3456
-<script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      * 取出字串長度x.length
+    * 轉成大寫a.toUpperCase()
+    * 轉成小寫a.toLowerCase()
+    * 去掉前後空白y.trim()
+    * 連接字串x.concat(y)
