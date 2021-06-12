@@ -18,6 +18,7 @@
     * 取出索引值 for(var i in a) {
       * (var i in a)是指a對i來說是第幾個數
     * console.log("a[%s]=%d",i,a[i]); }
+    * 輸入到陣列裡 a.push( '\t'+(i*j) )
   * 字串
     * 可以直接當字元 x = "Hello"
     * 可以相加 x=x+" World"
@@ -28,5 +29,7 @@
       * x=34
       * x="3+4"
       * x=3+4
-
-
+    * 取出特定字元 x="0123456789"
+      * 第三個開始拿兩個x.substr(3,2)//等於'34'
+      * 第三個到第七個x.substring(3,7)//等於'3456
+<script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
