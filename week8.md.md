@@ -1,4 +1,4 @@
-1. JavaScript文法
+1. <h1>JavaScript 2 <h1>
   * 輸出字串 console.log
     * 輸出字元console.log("文字");
     * 輸出數字console.log(i,j,i+j,i*j);
