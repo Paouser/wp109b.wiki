@@ -33,6 +33,9 @@
       * 第三個開始拿兩個x.substr(3,2)//等於'34'
       * 第三個到第七個x.substring(3,7)//等於'3456
       * 取出字串長度x.length
+      * 取出特定字元x[5] or x.charAt(5)
+      * 取出unicode 代碼 char.CodeAt(5)
+      * 取出第幾之後的字元 x.slice(3)
     * 轉成大寫a.toUpperCase()
     * 轉成小寫a.toLowerCase()
     * 去掉前後空白y.trim()
