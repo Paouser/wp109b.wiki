@@ -19,6 +19,7 @@
       * (var i in a)是指a對i來說是第幾個數
     * console.log("a[%s]=%d",i,a[i]); }
     * 輸入到陣列裡 a.push( '\t'+(i*j) )
+    * 輸出到外部 console.log(a.join(' ')
   * 字串
     * 可以直接當字元 x = "Hello"
     * 可以相加 x=x+" World"
