@@ -20,6 +20,14 @@
     * console.log("a[%s]=%d",i,a[i]); }
     * 輸入到陣列裡 a.push( '\t'+(i*j) )
     * 輸出到外部 console.log(a.join(' ')
+    * 連結陣列後傳回 a.concat([6,7,8])  ( 並不改變a )
+    * a = a.concat 改變a
+    * 加入符號 a.join('(特殊符號)')
+    * 從最尾端移出陣列 a.pop()
+    * 最前端移出 a.shift()
+    * 順序調換  a.reverse()
+    * 取出第二個到第四個之前 a.slice(2,4)  [4,3]
+    * 陣列排序小到大 a.sort()
   * 字串
     * 可以直接當字元 x = "Hello"
     * 可以相加 x=x+" World"
@@ -32,7 +40,7 @@
       * x=3+4
     * 取出特定字元 x="0123456789"
       * 第三個開始拿兩個x.substr(3,2)//等於'34'
-      * 第三個到第七個x.substring(3,7)//等於'3456
+      * 第四個到第七個x.substring(3,7)//等於'3456
       * 取出字串長度x.length
       * 取出特定字元x[5] or x.charAt(5)
       * 取出unicode 代碼 char.CodeAt(5)
