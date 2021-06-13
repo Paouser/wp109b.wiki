@@ -10,3 +10,4 @@
     * { 'name' : 'Mary' , 'age' : 28 } ] }
     * 執行迴圈 for ( let i in friends )
     * ( 如果迴圈執行第一次 ) 結果 friends[i].name = John 
+    * ( 迴圈第二次 ) friends[i].name = Mary
