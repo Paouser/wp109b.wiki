@@ -3,6 +3,10 @@
   * 設定某字元為函數 
     * function look (e) { return e; }
     * let c = look(e);
+  * 浮點數
+    * var a=0.3 , b=0.1+0.2;
+    * a-b === 0 is false
+    * a-b<0.1 is true
 1. <h1> 物件導向 二 </h1>
   * 取出物件索引值 
     * 設定物件 var george = { 'friends':[ 
