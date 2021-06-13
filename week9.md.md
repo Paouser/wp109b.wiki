@@ -24,6 +24,6 @@
     * =後沒有空格 console.log("max(9,5)="+m);
     * =後有一個空格 console.log("max(9,5)=",m);
 <h2>物件導向</h2>
-  * 設定 ccc= { name:'ccc', age:51 }
-  * 呼叫 ccc.name = "ccc"
-  * 呼叫 ccc.age = 51
+  * 設定 ccc= { name:'ccc', age:51 } <br>
+  * 呼叫 ccc.name = "ccc" <br>
+  * 呼叫 ccc.age = 51 <br>
