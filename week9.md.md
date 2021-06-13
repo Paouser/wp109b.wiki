@@ -31,3 +31,6 @@
   * 新增物件 ccc.age =51 <br>
   * 新增陣列 ccc.friends =[] <br>
   * 設定陣列 ccc.friends [0] = snoopy <br>
+  * 建立函數 var People = { name:"john" , age:30 , print:function() { console.log("name=" , this.name) } }<br>
+  * 執行函數 Peopie.print 
+    * 執行結果 name= john
