@@ -7,6 +7,7 @@
     * var a=0.3 , b=0.1+0.2;
     * a-b == 0 is false
     * a-b<0.1 is true
+    * 不要比較兩個浮點數是否相等!
 1. <h1> 物件導向 二 </h1>
   * 取出物件索引值 
     * 設定物件 var george = { 'friends':[ 
