@@ -1,4 +1,4 @@
-1. <h1>JAVASCRIPT 1 </h1>
+1. <h1>JavaScript 1 </h1>
   *<p>點擊改變文字 document.getElementById("代號").innerHTML(文字)</p.>
     * <p id="代號">內容</p>
     * <button type="button"
