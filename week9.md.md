@@ -24,6 +24,10 @@
     * =後沒有空格 console.log("max(9,5)="+m);
     * =後有一個空格 console.log("max(9,5)=",m);
 <h2>物件導向</h2>
-  * 設定 ccc= { name:'ccc', age:51 } <br>
-  * 呼叫 ccc.name = "ccc" <br>
-  * 呼叫 ccc.age = 51 <br>
+  * 設定物件 ccc= { name:'ccc', age:51 } <br>
+  * 呼叫物件 ccc.name = "ccc" <br>
+  * 呼叫物件 ccc.age = 51 <br>
+  * 刪除物件 delete ccc.age <br>
+  * 新增物件 ccc.age =51 <br>
+  * 新增陣列 ccc.friends =[] <br>
+  * 設定陣列 ccc.friends [0] = snoopy <br>
