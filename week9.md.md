@@ -23,3 +23,5 @@
   * 輸出字元 console.log
     * =後沒有空格 console.log("max(9,5)="+m);
     * =後有一個空格 console.log("max(9,5)=",m);
+<h2>物件導向</h2>
+  * 
