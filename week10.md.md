@@ -16,3 +16,10 @@
     * 執行迴圈 for ( let i in friends )
     * ( 如果迴圈執行第一次 ) friends[i].name = John 
     * ( 迴圈第二次 ) friends[i].name = Mary
+  * 宣告函數
+    * 使用( class )
+      * class User(name) { constructor(name) { this.name = name ; }
+      * sayHi() { console.log( this.name ); } }
+    * 使用( function )
+      * function User(name) { this.name = name; }
+      * User.prototype.sayHi = function() { console.log( this.name ); }
