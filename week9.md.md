@@ -23,7 +23,7 @@
   * 輸出字元 console.log
     * =後沒有空格 console.log("max(9,5)="+m);
     * =後有一個空格 console.log("max(9,5)=",m);
-<h2>物件導向</h2>
+<h2>物件導向 1</h2>
   * 設定物件 ccc= { name:'ccc', age:51 } <br>
   * 呼叫物件 ccc.name = "ccc" <br>
   * 呼叫物件 ccc.age = 51 <br>
