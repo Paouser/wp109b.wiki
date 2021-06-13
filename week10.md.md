@@ -3,3 +3,10 @@
   * 設定某字元為函數 
     * function look (e) { return e; }
     * let c = look(e);
+1. <h1> 物件導向 二 </h1>
+  * 取出物件索引值 
+    * 設定物件 var george = { 'friends':[ 
+    * { 'name' : 'John' , 'age' : 22 }
+    * { 'name' : 'Mary' , 'age' : 28 } ] }
+    * 執行迴圈 for ( let i in friends )
+    * ( 如果迴圈執行第一次 ) 結果 friends[i].name = John 
