@@ -23,3 +23,9 @@
     * 使用( function )
       * function User(name) { this.name = name; }
       * User.prototype.sayHi = function() { console.log( this.name ); }
+    * 繼承類別 extends
+      * class Animal { say() {} }
+      * class Dog extends Animal { say() { console.log('旺旺') } }
+      * class cat extends Animal { say() { console.log('喵喵') } }
+      * 呼叫函數 var animalList = [a,b]
+      * 多形 for ( var x of animalList) { x.say() }
